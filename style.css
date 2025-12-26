@@ -1,0 +1,64 @@
+*{
+    margin:0%;
+    padding:0%;
+}
+body,html{
+    height:100%;
+    width: 100%;
+     
+}
+#main{
+    height: 100%;
+    width: 100%;
+    background-color: #ade8f4;
+     align-items: center;
+    justify-content: center;
+    display: flex;
+    
+}
+#container{
+    height:68vh;
+    width: 25%;
+    background-color: white;
+    text-align: center;
+    border-radius: 10px;
+}
+h1{
+    margin: 20px;
+}
+.dropdown {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 20px;
+    background-color: #F7F9FC;
+    border-radius: 10px;
+}
+input{
+    height: 30px;
+    border-radius: 10px;
+    margin: 10px;
+    padding: 5px;
+}
+.select-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 5px;
+    border: 1px solid lightgrey;
+    border-radius: 0.3rem;
+}
+.from{
+    margin: 5px;
+}
+.to{
+margin: 5px; 
+} 
+.msg{
+    margin: 10px;
+}
+button{
+     height: 30px;
+     width: 150px;
+    border-radius: 10px;
+}
